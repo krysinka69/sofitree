@@ -1,0 +1,4 @@
+.build/
+.swiftpm/
+Sofitree.app/
+.DS_Store

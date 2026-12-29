@@ -1,0 +1,4 @@
+module CScan {
+    header "cscan.h"
+    export *
+}
