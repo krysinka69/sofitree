@@ -8,6 +8,16 @@ A native Mac app that shows what is taking up your disk: a folder list sorted by
 
 The pictures show a made-up folder.
 
+## Download
+
+**[Download Sofitree](https://github.com/krysinka69/sofitree/releases/latest/download/Sofitree.dmg)** for macOS 14 or newer, on Apple silicon and Intel Macs. There is nothing to build.
+
+1. Open the file and drag Sofitree onto the Applications folder.
+2. Open Sofitree. macOS stops it the first time, because the app isn't registered with Apple. Close that message without moving the app to the Trash.
+3. Go to System Settings → Privacy & Security, scroll down to Security and click **Open Anyway**. macOS asks for your password, and after that Sofitree opens normally.
+
+Some folders stay hidden until you give the app Full Disk Access in System Settings. It tells you when that is missing.
+
 ## What it does
 
 - Scans the whole Mac or one folder. A whole disk with 1.8 million files and folders took 6 seconds on a MacBook Air.
@@ -16,15 +26,14 @@ The pictures show a made-up folder.
 - **Move to Trash** always asks first. It refuses system folders and anything that was replaced since the scan.
 - Nothing leaves your Mac. The app has no network code.
 
-## Build it
+## Build it yourself
 
 Needs macOS 14 or newer and Apple's command line tools (`xcode-select --install`).
 
     ./build.sh
     open Sofitree.app
 
-Some folders stay hidden until you give the app Full Disk Access in System Settings. It tells you when that is missing.
-macOS may ask for this again after you rebuild it.
+macOS may ask for Full Disk Access again after you rebuild it. `./release.sh` makes the download above.
 
 ## How it works
 
